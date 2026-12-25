@@ -1,0 +1,17 @@
+command_id: 7A0.7A8.22C00B|fc=1
+test_cases:
+- expected_values:
+    G70_TP_FL: null
+    G70_TP_FR: null
+    G70_TP_RL: null
+    G70_TP_RR: null
+    G70_TT_FL: null
+    G70_TT_FR: null
+    G70_TT_RL: null
+    G70_TT_RR: null
+  response: |-
+    7A8102062C00BFFFFFF
+    7A82180000000020000
+    7A82200020000000200
+    7A823000002FB8FB98F
+    7A824B987AF87AFAAAA

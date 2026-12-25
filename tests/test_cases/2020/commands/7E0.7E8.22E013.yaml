@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22E013
+test_cases:
+- expected_values:
+    G70_BRAKE_BOOSTER_P: 0
+  response: |-
+    7E8101762E013000000
+    7E82100000000008010
+    7E82200000000000080
+    7E823100000AAAAAAAA
