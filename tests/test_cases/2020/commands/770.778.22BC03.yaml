@@ -1,0 +1,16 @@
+command_id: 770.778.22BC03
+test_cases:
+- expected_values:
+    G70_BELT_DRIV: 0
+    G70_BELT_PASS: 0
+    G70_DEFOG_SW: 0
+    G70_DOOR_FL: 0
+    G70_DOOR_FR: 0
+    G70_DOOR_RL: 0
+    G70_DOOR_RR: 0
+    G70_HANDBRAKE: 0
+    G70_HOOD: 0
+    G70_TRUNK: 0
+  response: |-
+    778100B62BC03FFFE20
+    778216200600400AAAA
