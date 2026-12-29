@@ -4,5 +4,5 @@ test_cases:
     CLR_DIST: 2417
   response: '7E80441310971'
 - expected_values:
-    CLR_DIST: 2490
-  response: 7E804413109BA
+    CLR_DIST: 2508
+  response: 7E804413109CC
